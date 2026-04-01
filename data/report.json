@@ -1,0 +1,32 @@
+```json
+{
+  "summary": "The system has been inspected and several issues have been identified, primarily related to thermal management.",
+  "observations": [
+    {
+      "area": "Thermal Management",
+      "issue": "Inadequate cooling system performance",
+      "cause": "Insufficient airflow, clogged air filters, and outdated cooling system design",
+      "severity": "HIGH"
+    },
+    {
+      "area": "Component Temperature",
+      "issue": "Excessive heat generation by key components",
+      "cause": "Inefficient component design, high ambient temperature, and inadequate thermal interface material",
+      "severity": "MEDIUM"
+    },
+    {
+      "area": "Thermal Monitoring",
+      "issue": "Inadequate thermal monitoring and alerting system",
+      "cause": "Outdated or missing thermal sensors, inadequate alerting thresholds, and insufficient monitoring software",
+      "severity": "LOW"
+    }
+  ],
+  "root_cause": "The primary root cause of the issues is the inadequate design and maintenance of the cooling system, which has led to a cascade of thermal management problems.",
+  "recommendations": [
+    "Upgrade the cooling system to a more efficient and modern design",
+    "Implement a regular maintenance schedule for air filters and thermal interfaces",
+    "Install advanced thermal sensors and monitoring software to provide real-time alerts and notifications",
+    "Conduct a thorough analysis of component temperatures and optimize component design for better thermal performance"
+  ]
+}
+```
